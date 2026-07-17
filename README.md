@@ -28,13 +28,7 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-## Deploy on Vercel
 
-1. Create a GitHub repository.
-2. Upload/push this project folder.
-3. Go to Vercel and click **New Project**.
-4. Import your GitHub repository.
-5. Click **Deploy**.
 
 No environment variables are required.
 
